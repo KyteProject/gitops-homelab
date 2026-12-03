@@ -31,7 +31,7 @@ spec:
           app:
             image:
               repository: docker.io/docmost/docmost
-              tag: 0.97.0@sha256:40c454d74ffdd9ecb15833e4d96f3a630d59aad862a1869381ae6ee086454419
+              tag: 0.98.1@sha256:8c3a61ab7a70e8101d2b851790cc17fc71b7eb394318e88ccce32d0782e9212c
             env:
               APP_URL: https://docmost.omux.io
               MAIL_DRIVER: smtp
