@@ -16,7 +16,7 @@ spec:
           app:
             image:
               repository: gotenberg/gotenberg
-              tag: 8.39@sha256:13672f317b443c793e972b1bd2155ec62a3e7b6891b411e8196442cc053ee5f5
+              tag: 9.13@sha256:5365650fad7b5e49bdff05b4a07486c64131c889008b0799a578c05132cded1f
             command:
               - "gotenberg"
               - "--chromium-disable-javascript=true"
