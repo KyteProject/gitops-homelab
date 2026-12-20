@@ -8,7 +8,7 @@ releases:
   - name: cilium
     namespace: kube-system
     chart: oci://quay.io/cilium/charts/cilium
-    version: 1.20.4
+    version: 1.20.6
     values: [ "./templates/values.yaml.gotmpl" ]
     hooks:
       # Advertise Kubernetes VIP
@@ -26,14 +26,14 @@ releases:
   - name: coredns
     namespace: kube-system
     chart: oci://ghcr.io/coredns/charts/coredns
-    version: 1.49.0
+    version: 1.50.10
     values: [ "./templates/values.yaml.gotmpl" ]
     needs: [ "kube-system/cilium" ]
 
   - name: spegel
     namespace: kube-system
     chart: oci://ghcr.io/spegel-org/helm-charts/spegel
-    version: 0.8.1
+    version: 0.8.3
     values: [ "./templates/values.yaml.gotmpl" ]
     needs: [ "kube-system/coredns" ]
 
@@ -54,7 +54,7 @@ releases:
   - name: onepassword-connect
     namespace: external-secrets
     chart: oci://ghcr.io/1password/connect
-    version: 2.4.3
+    version: 2.4.4
     values: [ "./templates/values.yaml.gotmpl" ]
     needs: [ "external-secrets/external-secrets" ]
     hooks:
