@@ -23,7 +23,7 @@ spec:
           init-db:
             image:
               repository: ghcr.io/home-operations/postgres-init
-              tag: 18.6@sha256:87627baaddb0cabed4ebe033e75038e5c7b6b081c18e86514c99067179a90719
+              tag: 18.7@sha256:6d4cfa4b8d343eb6fa0de8dd9ec416a2007f346bb631fc8e246e1f39eee6c4aa
             envFrom: &envFrom
               - secretRef:
                   name: airtrail-secret
@@ -33,7 +33,7 @@ spec:
               # Not ghcr.io/johanohly/airtrail: that path denies anonymous pulls.
               # The project publishes to Docker Hub under johly.
               repository: docker.io/johly/airtrail
-              tag: v3.13.1@sha256:800466d42393a0a9f360a93d98ab8da524381b19f3c06cd4552c27106d982e3d
+              tag: v3.15.1@sha256:0d81f5f09affe6ece156cdd504a9dc573cac45014ddf73555a5ef1da65c4654b
             env:
               ORIGIN: https://airtrail.omux.io
               TZ: Europe/London
