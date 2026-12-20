@@ -52,5 +52,14 @@
       matchPackageNames: ['quay.io/ceph/ceph'],
       allowedVersions: '/^v\\d+\\.2\\.\\d+$/',
     },
+    {
+      // Gotenberg 9 drops the pdfa form field and the /forms/pdfengines
+      // routes that paperless-ngx still calls, so conversions fail with a 400.
+      // Lift this once paperless-ngx supports v9 (paperless-ngx#14839).
+      description: 'Hold Gotenberg on v8 until paperless-ngx supports v9',
+      matchDatasources: ['docker'],
+      matchPackageNames: ['gotenberg/gotenberg'],
+      allowedVersions: '<9',
+    },
   ],
 }
