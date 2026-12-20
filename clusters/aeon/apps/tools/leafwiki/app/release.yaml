@@ -23,7 +23,7 @@ spec:
           app:
             image:
               repository: ghcr.io/perber/leafwiki
-              tag: v0.14.2@sha256:bc07b7d0f3de916233a570f6d4b54fe14de0e2cb77e179e6a07bf417fb109585
+              tag: v0.15.2@sha256:9b99a1cdab68ba529c9614774122429ace5b0c39c70fbce5109cbd9d1b9fef95
             env:
               # LEAFWIKI_ALLOW_INSECURE is deliberately unset: the gateway
               # terminates TLS and forwards X-Forwarded-Proto, which is what
