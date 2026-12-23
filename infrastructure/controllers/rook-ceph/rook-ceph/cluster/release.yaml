@@ -32,6 +32,16 @@ spec:
     monitoring:
       enabled: true
       createPrometheusRules: true
+      # Upstream ships these with no `for`, so a single 1m rate spike on the
+      # thunderbolt ring or the i40e uplink fires and resolves within one
+      # evaluation, sending roughly 200 Pushover notifications a day. Sustained
+      # errors are still covered by NodeNetworkReceiveErrs and
+      # NodeNetworkTransmitErrs from kube-prometheus-stack.
+      prometheusRuleOverrides:
+        CephNodeNetworkPacketDrops:
+          for: 15m
+        CephNodeNetworkPacketErrors:
+          for: 15m
     toolbox:
       enabled: true
     route:
