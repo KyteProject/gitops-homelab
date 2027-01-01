@@ -30,14 +30,3 @@ spec:
   matchers:
     - name: alertname
       value: KubeHpaMaxedOut
----
-apiVersion: observability.giantswarm.io/v1alpha2
-kind: Silence
-metadata:
-  name: nas-memory-high-utilization
-spec:
-  matchers:
-    - name: alertname
-      value: NodeMemoryHighUtilization
-    - name: instance
-      value: tank.lan:9100
