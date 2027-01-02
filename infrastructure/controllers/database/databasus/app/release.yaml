@@ -26,7 +26,7 @@ spec:
           copy-ui:
             image:
               repository: docker.io/databasus/databasus
-              tag: v3.87.0@sha256:ac740ee7e6b90fa9c7237037132ed70c90b354a0291990027b8280ae00fce0e9
+              tag: v3.88.0@sha256:899315a7f0ba46df294956c4a85ddb8efbeeac0c600647e26b80d6139cc659ad
             # -r not -a: -a preserves timestamps, which a non-root container cannot
             # set on the emptyDir mount root ("cp: preserving times ... not permitted")
             command: ["sh", "-c", "cp -r /app/ui/build/. /ui-build/"]
@@ -38,7 +38,7 @@ spec:
           app:
             image:
               repository: docker.io/databasus/databasus
-              tag: v3.87.0@sha256:ac740ee7e6b90fa9c7237037132ed70c90b354a0291990027b8280ae00fce0e9
+              tag: v3.88.0@sha256:899315a7f0ba46df294956c4a85ddb8efbeeac0c600647e26b80d6139cc659ad
             env:
               TZ: Europe/London
             probes:
